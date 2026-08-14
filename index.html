@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f0f13" />
+  <title>ELARSAM97 | Stream</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-wrap">
+      <a class="brand" href="#">ELARSAM97</a>
+      <span class="live-pill"><span class="live-dot"></span> EN VIVO</span>
+    </div>
+    <div class="top-actions">
+      <button id="toggleChatBtn" class="top-btn mobile-only" type="button">Ocultar chat</button>
+      <button id="fullscreenBtn" class="top-btn" type="button" title="Pantalla completa">⛶</button>
+    </div>
+  </header>
+
+  <main class="layout" id="layout">
+    <section class="video-column">
+      <div class="player-shell" id="playerShell">
+        <iframe
+          id="mainStream"
+          class="main-stream"
+          title="Stream principal"
+          src="about:blank"
+          allow="autoplay; camera; microphone; display-capture; encrypted-media; picture-in-picture; fullscreen"
+          allowfullscreen
+          frameborder="0">
+        </iframe>
+
+        <div id="streamPlaceholder" class="placeholder">
+          <div class="placeholder-card">
+            <div class="camera-icon">◉</div>
+            <h1>Preparando stream…</h1>
+            <p>Conectando con VDO.Ninja.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="stream-meta">
+        <div class="channel-row">
+          <div class="avatar">E</div>
+          <div class="channel-copy">
+            <h1>ELARSAM97</h1>
+            <p>Stream en vivo</p>
+          </div>
+        </div>
+
+        <div class="social-buttons">
+          <a class="social kick" href="https://kick.com/elarsam97" target="_blank" rel="noopener noreferrer">Kick</a>
+          <a class="social twitch" href="https://www.twitch.tv/elarsam15" target="_blank" rel="noopener noreferrer">Twitch</a>
+          <a class="social tiktok" href="https://www.tiktok.com/@elarsam" target="_blank" rel="noopener noreferrer">TikTok</a>
+        </div>
+      </div>
+
+      <div class="mobile-chat-control mobile-only">
+        <button id="mobileChatBtn" class="mobile-chat-btn" type="button">Ocultar chat</button>
+      </div>
+    </section>
+
+    <aside class="chat-column" id="chatColumn">
+      <div class="chat-header">
+        <div class="chat-title-group">
+          <strong>Chat</strong>
+          <span class="chat-status">KICK</span>
+        </div>
+        <a
+          class="chat-open-btn"
+          href="https://kick.com/elarsam97"
+          target="_blank"
+          rel="noopener noreferrer">
+          Escribir ↗
+        </a>
+      </div>
+
+      <iframe
+        id="kickChat"
+        class="chat-frame"
+        title="Chat de Kick"
+        src="https://kick.com/popout/elarsam97/chat"
+        allow="clipboard-read; clipboard-write"
+        frameborder="0">
+      </iframe>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <span>Kick · Twitch · TikTok</span>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
